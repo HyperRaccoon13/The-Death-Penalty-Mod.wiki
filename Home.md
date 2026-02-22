@@ -20,4 +20,51 @@ Wildcard Match: minecraft:* *\_sword mymod:boss\_\*
 
 Tag Match: #namespace:tagname
 
-
+### Full Example of a config
+```json
+{
+  "global": {
+    "enabled": true,
+    "onlyWithKeepInventory": true,
+    "dev": false,
+    "matchMode": "FIRST"
+  },
+  "rules": [
+    {
+      "name": "Death By Fire (Overworld only)",
+      "priority": 0,
+      "when": [
+        "inFire",
+        "onFire"
+      ],
+      "where": [
+        "minecraft:overworld"
+      ],
+      "from": [],
+      "using": [],
+      "penalties": [
+        {
+          "type": "set_food",
+          "value": 1,
+          "saturationValue": 0.0
+        }
+      ]
+    },
+    {
+      "name": "All zombie melee deaths hurt",
+      "priority": 50,
+      "from": ["minecraft:zombie"],
+      "using": ["minecraft:*_sword"],
+      "penalties": [
+        { "type": "set_food", "value": 4, "saturationValue": 0.0 }
+      ]
+    }
+  ],
+  "defaultPenalties": [
+    {
+      "type": "xp_percent",
+      "valueF": 0.25
+    }
+  ]
+}
+```
