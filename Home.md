@@ -1,1 +1,6 @@
-Welcome to the The-Death-Penalty-Mod wiki!
+# Death Penalty  Wiki
+
+This wiki explains every available configuration option, with
+examples.
+
+[Penalty Types](Penalty-Types)
