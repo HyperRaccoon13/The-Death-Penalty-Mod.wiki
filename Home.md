@@ -16,7 +16,7 @@ examples.
 ### Matching System
 Exact Match: minecraft:zombie
 
-Wildcard Match: minecraft:* *\_sword mymod:boss\_\*
+Wildcard Match: ```minecraft:*_sword``` ```mymod:boss_*```
 
 Tag Match: #namespace:tagname
 
