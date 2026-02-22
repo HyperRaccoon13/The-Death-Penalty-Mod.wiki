@@ -1,3 +1,11 @@
+# Default Penalties
+If no rule matches, defaultPenalties apply.
+
+Example:
+
+```"defaultPenalties": [{ "type": "xp_percent", "valueF": 0.5 }]```
+
+# Custom Penalties
 
 ## set_health
 
@@ -24,10 +32,3 @@ Keeps a percentage of total XP. Value must be between 0.0 and 1.0.
 true }``
 
 Applies a status effect in ticks.
-
-# Default Penalties
-If no rule matches, defaultPenalties apply.
-
-Example:
-
-```"defaultPenalties": [{ "type": "xp_percent", "valueF": 0.5 }]```
