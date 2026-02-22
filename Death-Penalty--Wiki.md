@@ -1,4 +1,0 @@
-This wiki explains every available configuration option, with
-examples.
-
-[Penalty Types](Penalty-Types)
