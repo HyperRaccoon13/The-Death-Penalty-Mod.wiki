@@ -17,3 +17,14 @@ recommended while building rules.\
 FIRST -> Only the highest-priority matching rule applies.\
 ALL -> Every matching rule applies (stacking penalties).\
 <sup>*Type: String*</sup>
+
+
+## Example
+```json
+  "global": {
+    "enabled": true,
+    "onlyWithKeepInventory": true,
+    "dev": false,
+    "matchMode": "FIRST"
+  },
+```
